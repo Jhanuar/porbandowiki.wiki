@@ -1,0 +1,1 @@
+# Diagramas de flujo o actividades de los bloques de software implementados:
