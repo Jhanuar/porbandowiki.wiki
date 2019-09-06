@@ -1,0 +1,1 @@
+# Descripción del funcionamiento del sensor digital DS18B20:
