@@ -33,7 +33,6 @@ led.
 
 El circuito asociado al sensor de temperatura se ve reflejado
 en la (Fig. 3).
-#Resultados de validación:
 
-#video  de validación:
+# video  de validación:
 [video funcionamiento y test](https://youtu.be/U2eVAcsBwuA)
