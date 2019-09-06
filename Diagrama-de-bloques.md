@@ -1,0 +1,1 @@
+# Diagrama de bloques (completo de su solución):
