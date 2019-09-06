@@ -1,6 +1,8 @@
 # Documentación del código generado:
 **aqui presentaremos el codigo quenerado del node-red que contiene el html con javascrit, ademas de metodos, inputs,outpust de los circuitos**
 
+![uml](https://github.com/Cristancho98/Intermediate_project1/blob/master/Diagramas/Captura.PNG?raw=true)
+
 [
     {
         "id": "a838f7eb.202cf8",
