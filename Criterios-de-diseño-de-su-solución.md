@@ -1,5 +1,5 @@
 # Criterios de diseño de su solución:
-para el diseño del proyecto nos centramos en el flujo del circuito y la alarma  con la pagina:
+nos decidimos por usar html con javascript para la parte web de la pagina y para el diseño del proyecto nos centramos en el flujo del circuito y la alarma  con la pagina:
 
 ![ciucuito](https://github.com/Cristancho98/Intermediate_project1/blob/master/Diagramas/PULL%20Y%20LED.PNG?raw=true)
 
